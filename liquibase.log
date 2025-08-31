@@ -1,0 +1,10 @@
+ago. 30, 2025 10:37:20 PM liquibase.database
+INFORMAÇÕES: Set default schema name to PUBLIC
+ago. 30, 2025 10:37:21 PM liquibase.command
+INFORMAÇÕES: Logging exception.
+ERROR: Exception Details
+ERROR: Exception Primary Class:  ChangeLogParseException
+ERROR: Exception Primary Reason:  db/changelog/db.changelog-master.yml does not exist
+ERROR: Exception Primary Source:  4.29.1
+ago. 30, 2025 10:37:21 PM liquibase.command
+INFORMAÇÕES: Command execution complete
