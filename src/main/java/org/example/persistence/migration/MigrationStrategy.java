@@ -5,6 +5,7 @@ import liquibase.database.jvm.JdbcConnection;
 import liquibase.exception.LiquibaseException;
 import liquibase.resource.ClassLoaderResourceAccessor;
 import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
 
 import java.io.FileOutputStream;
 import java.io.IOException;
@@ -15,10 +16,13 @@ import java.sql.SQLException;
 
 import static org.example.persistence.config.ConnectionConfig.getConnection;
 
-@AllArgsConstructor
 public class MigrationStrategy {
 
     private final Connection connection;
+
+    public MigrationStrategy(Connection connection) {
+        this.connection = connection;
+    }
 
     public void executeMigration(){
         var originalOut = System.out;
